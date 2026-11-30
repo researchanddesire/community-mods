@@ -1,0 +1,30 @@
+title: OSSM Slider Remote
+author: Lucy Chapar
+product: ossm
+description: >-
+  A screen-free wired OSSM handset with three physical sliders for Stroke,
+  Depth and Speed, plus START and STOP keys, on one 100 × 100 mm two-layer
+  PCB in a printed four-colour case.
+mod_version: 1
+compatibility:
+  - OSSM with matching handset firmware (in development; not yet available)
+images:
+  - img/ossm-slider-remote.png
+  - img/ossm-slider-remote-pcb.png
+tags:
+  - controller
+  - sliders
+  - kicad
+  - freecad
+license: CERN-OHL-S-2.0
+safety:
+  affects_restraint_release: false
+  affects_applied_force: true
+  affects_electrical: true
+  notes: >-
+    Commands OSSM speed, stroke and depth over the stock RJ45 cable and is
+    powered from that port. STOP clears the handset's ARM latch and disables
+    the cable driver in hardware, and rearming needs START at zero speed, but
+    STOP does not remove motor power. The PCB and case are checked in CAD
+    (ERC and DRC clean) only: not yet built, powered or tested on a machine,
+    and the firmware is not released. Keep the machine's own stop within reach.

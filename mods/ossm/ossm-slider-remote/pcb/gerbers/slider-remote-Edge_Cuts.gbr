@@ -1,0 +1,26 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,10.99.0-bp.12.5*%
+%TF.CreationDate,2026-11-30T13:10:40-05:00*%
+%TF.ProjectId,slider-remote,736c6964-6572-42d7-9265-6d6f74652e6b,rev?*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Profile,NP*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 10.99.0-bp.12.5) date 2026-11-30 13:10:40*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+%TA.AperFunction,Profile*%
+%ADD10C,0.050000*%
+%TD*%
+G04 APERTURE END LIST*
+D10*
+X0Y5700000D02*
+X100000000Y5700000D01*
+X0Y-94300000D02*
+X0Y5700000D01*
+X100000000Y5700000D02*
+X100000000Y-94300000D01*
+X100000000Y-94300000D02*
+X0Y-94300000D01*
+M02*
