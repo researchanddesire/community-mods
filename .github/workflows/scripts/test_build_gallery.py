@@ -42,6 +42,7 @@ class ProjectHubBuildTests(unittest.TestCase):
                 "OSSM Possum",
                 "OSSM Remote Clip",
                 "OSSM RS-485 PCB Cover",
+                "OSSM Slider Remote",
                 "OSSM Web Control",
                 "Phone Vault",
             ],
