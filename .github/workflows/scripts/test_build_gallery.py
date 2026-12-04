@@ -45,6 +45,7 @@ class ProjectHubBuildTests(unittest.TestCase):
                 "OSSM Slider Remote",
                 "OSSM Web Control",
                 "Phone Vault",
+                "Upper PitClamp with PCB Enclosure",
             ],
             [project["title"] for project in self.projects],
         )
