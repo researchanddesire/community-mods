@@ -1,0 +1,27 @@
+title: Upper PitClamp with PCB Enclosure
+author: R+D
+product: ossm
+description: >-
+  Prototype combining the upper stand's motor clamp and motherboard enclosure, with a
+  removable reset/AUX cover, readable I/O symbols and four-color heart-and-gear
+  artwork with segmented rings. Includes editable FreeCAD and print downloads.
+mod_version: 1
+compatibility:
+  - OSSM one-arm and two-arm stand CAD configurations in the linked source; digitally checked, physical fit unvalidated
+  - Standard PitClamp Mini v1.1-derived enclosure with an M6 × 25 hinge screw
+license: CERN-OHL-S-2.0
+images:
+  - img/pitclamp-enclosure.png
+tags:
+  - pitclamp
+  - enclosure
+  - multicolor
+  - freecad
+safety:
+  affects_restraint_release: false
+  affects_applied_force: true
+  affects_electrical: true
+  notes: >-
+    Changes the load-bearing clamp and hinge, PCB packaging and printed reset/AUX
+    actuators. Circuitry is unchanged. Check mount security, button travel and
+    cable clearance; physical fit, control force and loaded strength remain untested.

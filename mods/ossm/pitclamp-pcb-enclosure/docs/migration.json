@@ -1,0 +1,597 @@
+{
+  "format_version": 1,
+  "source_repository": "researchanddesire/OSSM",
+  "source_commit": "74658b24405eae35bfdadbdc2bf749254ec18a02",
+  "source_upper_subtree": "hardware/cad/stand/pitclamp-enclosure",
+  "source_upper_tree_git_sha1": "161b5f45feb720afc5911a7c5e36217e1fd52dbb",
+  "migration_scope": "Host the complete upper PitClamp PCB enclosure/cover, exact customized representative stand assembly, and matched actuator-clamp sources. Lower/passive stand print kits are not part of this entry.",
+  "source_payload_files": 31,
+  "all_non_documentation_payload_bytes_unchanged": true,
+  "original_documentation_bytes_preserved_for_source_json_and_upstream_checksums": true,
+  "documentation_changes": "DESIGN.md and DEVELOPMENT.md have relocated links plus a historical-snapshot note; DESIGN.md checksum instructions now name the hosted project root. The original actuator-pitclamp README retains its text with links only relocated or pinned to its source commit. Original and hosted documentation identities are recorded per file.",
+  "files": [
+    {
+      "source_repository": "researchanddesire/OSSM",
+      "source_commit": "74658b24405eae35bfdadbdc2bf749254ec18a02",
+      "source_path": "hardware/cad/stand/actuator-pitclamp/57aim-ring.step",
+      "source_git_blob_sha1": "34bdd4729bb6b533bc68a1f24c2e64cefe89d1fd",
+      "source_sha256": "737be676eeca4c6b95444929e32c3ccb701db9a95372d3d11076613d89386094",
+      "source_bytes": 4997745,
+      "hosted_path": "cad/actuator-pitclamp/57aim-ring.step",
+      "hosted_git_blob_sha1": "34bdd4729bb6b533bc68a1f24c2e64cefe89d1fd",
+      "hosted_sha256": "737be676eeca4c6b95444929e32c3ccb701db9a95372d3d11076613d89386094",
+      "hosted_bytes": 4997745,
+      "bytes_unchanged": true
+    },
+    {
+      "source_repository": "researchanddesire/OSSM",
+      "source_commit": "74658b24405eae35bfdadbdc2bf749254ec18a02",
+      "source_path": "hardware/cad/stand/actuator-pitclamp/README.md",
+      "source_git_blob_sha1": "0ed2c169eb79650d7612485d384c807f26cb8fa8",
+      "source_sha256": "c498a3c04b86f5721d31bf6afecd52171039982e7e908a2ea445bb6fcecd85a0",
+      "source_bytes": 932,
+      "hosted_path": "cad/actuator-pitclamp/README.md",
+      "hosted_git_blob_sha1": "27850325b8f1674a3c0254e9980d9c3ce597fed2",
+      "hosted_sha256": "a8229bdce6baa1b2741c1c9db7cc14397e5d09304cbe3a0b6f9c30bbaafe0bd0",
+      "hosted_bytes": 929,
+      "bytes_unchanged": false,
+      "documentation_edits": [
+        {
+          "old": "../pitclamp-enclosure/DEVELOPMENT.md",
+          "new": "../../docs/DEVELOPMENT.md"
+        },
+        {
+          "old": "../../actuator/source.json",
+          "new": "../../docs/actuator-source.json"
+        },
+        {
+          "old": "../../../../LICENSES/CERN-OHL-S-2.0.txt",
+          "new": "../../../../../LICENSES/CERN-OHL-S-2.0.txt"
+        }
+      ]
+    },
+    {
+      "source_repository": "researchanddesire/OSSM",
+      "source_commit": "74658b24405eae35bfdadbdc2bf749254ec18a02",
+      "source_path": "hardware/cad/stand/actuator-pitclamp/dogbone-bolts.step",
+      "source_git_blob_sha1": "f24249ebb56b81a443165862b61e84229f37ce84",
+      "source_sha256": "5487616f1d13eb2df12c72802d43e22d009ed0549743a450569dba5fda38f831",
+      "source_bytes": 44562,
+      "hosted_path": "cad/actuator-pitclamp/dogbone-bolts.step",
+      "hosted_git_blob_sha1": "f24249ebb56b81a443165862b61e84229f37ce84",
+      "hosted_sha256": "5487616f1d13eb2df12c72802d43e22d009ed0549743a450569dba5fda38f831",
+      "hosted_bytes": 44562,
+      "bytes_unchanged": true
+    },
+    {
+      "source_repository": "researchanddesire/OSSM",
+      "source_commit": "74658b24405eae35bfdadbdc2bf749254ec18a02",
+      "source_path": "hardware/cad/stand/actuator-pitclamp/dogbone-nuts.step",
+      "source_git_blob_sha1": "c84ca21c15e647dd09f935eae144f545a5e4572a",
+      "source_sha256": "b0df0c84415dccf05d236e4f7b25738ae09244ab07fd0456aee6cfa9d16281d0",
+      "source_bytes": 80761,
+      "hosted_path": "cad/actuator-pitclamp/dogbone-nuts.step",
+      "hosted_git_blob_sha1": "c84ca21c15e647dd09f935eae144f545a5e4572a",
+      "hosted_sha256": "b0df0c84415dccf05d236e4f7b25738ae09244ab07fd0456aee6cfa9d16281d0",
+      "hosted_bytes": 80761,
+      "bytes_unchanged": true
+    },
+    {
+      "source_repository": "researchanddesire/OSSM",
+      "source_commit": "74658b24405eae35bfdadbdc2bf749254ec18a02",
+      "source_path": "hardware/cad/stand/actuator-pitclamp/one-piece-lever.step",
+      "source_git_blob_sha1": "e9abc9335b787084fd79550435f147ee98cec447",
+      "source_sha256": "6b41110f59d1e5a5367dd07748b46e08ad2e2c73ecbd450f1cb79a9da143504b",
+      "source_bytes": 167210,
+      "hosted_path": "cad/actuator-pitclamp/one-piece-lever.step",
+      "hosted_git_blob_sha1": "e9abc9335b787084fd79550435f147ee98cec447",
+      "hosted_sha256": "6b41110f59d1e5a5367dd07748b46e08ad2e2c73ecbd450f1cb79a9da143504b",
+      "hosted_bytes": 167210,
+      "bytes_unchanged": true
+    },
+    {
+      "source_repository": "researchanddesire/OSSM",
+      "source_commit": "74658b24405eae35bfdadbdc2bf749254ec18a02",
+      "source_path": "hardware/cad/stand/actuator-pitclamp/upper.step",
+      "source_git_blob_sha1": "7301a92e974cc0cc3f67a4d0a57270eaaad95967",
+      "source_sha256": "97e5384e315b183600e4a3eb0e0f2c73ceeb206daf0f28b47d94e7a93882dab2",
+      "source_bytes": 3360666,
+      "hosted_path": "cad/actuator-pitclamp/upper.step",
+      "hosted_git_blob_sha1": "7301a92e974cc0cc3f67a4d0a57270eaaad95967",
+      "hosted_sha256": "97e5384e315b183600e4a3eb0e0f2c73ceeb206daf0f28b47d94e7a93882dab2",
+      "hosted_bytes": 3360666,
+      "bytes_unchanged": true
+    },
+    {
+      "source_repository": "researchanddesire/OSSM",
+      "source_commit": "74658b24405eae35bfdadbdc2bf749254ec18a02",
+      "source_path": "hardware/cad/stand/pitclamp-enclosure/m6x25-hinge-screw.step",
+      "source_git_blob_sha1": "e3cb2436f0afd1c93ece2aae0051ce55258e0c14",
+      "source_sha256": "765765b0e5cc7e4814a0e0038842dfbe2d14366aee18f5b7f423d721c94019f9",
+      "source_bytes": 905192,
+      "hosted_path": "cad/m6x25-hinge-screw.step",
+      "hosted_git_blob_sha1": "e3cb2436f0afd1c93ece2aae0051ce55258e0c14",
+      "hosted_sha256": "765765b0e5cc7e4814a0e0038842dfbe2d14366aee18f5b7f423d721c94019f9",
+      "hosted_bytes": 905192,
+      "bytes_unchanged": true,
+      "documentation_edits": []
+    },
+    {
+      "source_repository": "researchanddesire/OSSM",
+      "source_commit": "74658b24405eae35bfdadbdc2bf749254ec18a02",
+      "source_path": "hardware/cad/ossm-assembly.FCStd",
+      "source_git_blob_sha1": "90b7cdb0ea9939491769a528fd17534909fb6f80",
+      "source_sha256": "93f0ee1fb841580b86e15436ab69be4a8d2e71864d7986264bc734e39c5de651",
+      "source_bytes": 71294123,
+      "hosted_path": "cad/ossm-assembly.FCStd",
+      "hosted_git_blob_sha1": "90b7cdb0ea9939491769a528fd17534909fb6f80",
+      "hosted_sha256": "93f0ee1fb841580b86e15436ab69be4a8d2e71864d7986264bc734e39c5de651",
+      "hosted_bytes": 71294123,
+      "bytes_unchanged": true,
+      "role": "Self-contained customized single- and double-arm representative assembly"
+    },
+    {
+      "source_repository": "researchanddesire/OSSM",
+      "source_commit": "74658b24405eae35bfdadbdc2bf749254ec18a02",
+      "source_path": "hardware/cad/stand/pitclamp-enclosure/pitclamp-enclosure.FCStd",
+      "source_git_blob_sha1": "c1a087ef396bafb41784b3b2e5b241be31dc4cc1",
+      "source_sha256": "45841b24a6c2e4f9187c6ac6879787e1b28aaac3085cbab28e20998ba5eed978",
+      "source_bytes": 20075650,
+      "hosted_path": "cad/pitclamp-enclosure.FCStd",
+      "hosted_git_blob_sha1": "c1a087ef396bafb41784b3b2e5b241be31dc4cc1",
+      "hosted_sha256": "45841b24a6c2e4f9187c6ac6879787e1b28aaac3085cbab28e20998ba5eed978",
+      "hosted_bytes": 20075650,
+      "bytes_unchanged": true,
+      "documentation_edits": []
+    },
+    {
+      "source_repository": "researchanddesire/OSSM",
+      "source_commit": "74658b24405eae35bfdadbdc2bf749254ec18a02",
+      "source_path": "hardware/cad/stand/pitclamp-enclosure/pitclamp-enclosure.step",
+      "source_git_blob_sha1": "3f0b0cfb43ff2ac49bcb7ccc25ae2242245ac348",
+      "source_sha256": "466c15498cfab7db3009845cade353465f4bdfe0f53448163b5949ba2dc8b2d1",
+      "source_bytes": 32686111,
+      "hosted_path": "cad/pitclamp-enclosure.step",
+      "hosted_git_blob_sha1": "3f0b0cfb43ff2ac49bcb7ccc25ae2242245ac348",
+      "hosted_sha256": "466c15498cfab7db3009845cade353465f4bdfe0f53448163b5949ba2dc8b2d1",
+      "hosted_bytes": 32686111,
+      "bytes_unchanged": true,
+      "documentation_edits": []
+    },
+    {
+      "source_repository": "researchanddesire/OSSM",
+      "source_commit": "74658b24405eae35bfdadbdc2bf749254ec18a02",
+      "source_path": "hardware/cad/stand/pitclamp-enclosure/README.md",
+      "source_git_blob_sha1": "b411a6981f83294b9ce97870a43b696affa1a9c6",
+      "source_sha256": "11243cd98a1d82c57e79db3ff98a22f0589b1dd583cf9186df251f82b3247e59",
+      "source_bytes": 11730,
+      "hosted_path": "docs/DESIGN.md",
+      "hosted_git_blob_sha1": "b1a3a60e32143b33332004f88b434c0a893253fc",
+      "hosted_sha256": "e6f4da8cd5d6ebeddd302f402add3789417beff8c7c75d2950804496f1d926f5",
+      "hosted_bytes": 12266,
+      "bytes_unchanged": false,
+      "documentation_edits": [
+        {
+          "old": "pitclamp-enclosure.FCStd",
+          "new": "../cad/pitclamp-enclosure.FCStd"
+        },
+        {
+          "old": "print/pitclamp-enclosure.3mf",
+          "new": "../print/pitclamp-enclosure.3mf"
+        },
+        {
+          "old": "print/pitclamp-enclosure-bambu-p2s-0p6.3mf",
+          "new": "../print/pitclamp-enclosure-bambu-p2s-0p6.3mf"
+        },
+        {
+          "old": "print/body.stl",
+          "new": "../print/body.stl"
+        },
+        {
+          "old": "print/cover.stl",
+          "new": "../print/cover.stl"
+        },
+        {
+          "old": "print/body-black.stl",
+          "new": "../print/body-black.stl"
+        },
+        {
+          "old": "print/body-cyan.stl",
+          "new": "../print/body-cyan.stl"
+        },
+        {
+          "old": "print/body-white.stl",
+          "new": "../print/body-white.stl"
+        },
+        {
+          "old": "print/body-pink.stl",
+          "new": "../print/body-pink.stl"
+        },
+        {
+          "old": "print/cover-black.stl",
+          "new": "../print/cover-black.stl"
+        },
+        {
+          "old": "print/cover-cyan.stl",
+          "new": "../print/cover-cyan.stl"
+        },
+        {
+          "old": "print/cover-white.stl",
+          "new": "../print/cover-white.stl"
+        },
+        {
+          "old": "print/cover-pink.stl",
+          "new": "../print/cover-pink.stl"
+        },
+        {
+          "old": "pitclamp-enclosure.step",
+          "new": "../cad/pitclamp-enclosure.step"
+        },
+        {
+          "old": "m6x25-hinge-screw.step",
+          "new": "../cad/m6x25-hinge-screw.step"
+        },
+        {
+          "old": "artwork/rd-conformal-neo-memphis.svg",
+          "new": "../src/artwork/rd-conformal-neo-memphis.svg"
+        },
+        {
+          "old": "SHA256SUMS",
+          "new": "../SHA256SUMS"
+        },
+        {
+          "old": "../../ossm-assembly.FCStd",
+          "new": "../cad/ossm-assembly.FCStd"
+        },
+        {
+          "old": "From this directory, verify the tracked binary artifacts with:",
+          "new": "From this hosted project's root, verify the copied binary artifacts with:"
+        },
+        {
+          "added": "Historical snapshot and relocation note"
+        }
+      ]
+    },
+    {
+      "source_repository": "researchanddesire/OSSM",
+      "source_commit": "74658b24405eae35bfdadbdc2bf749254ec18a02",
+      "source_path": "hardware/cad/stand/pitclamp-enclosure/DEVELOPMENT.md",
+      "source_git_blob_sha1": "f88271f7025d15c9056a51d049ee18266aa99115",
+      "source_sha256": "222c4f9aaf9192059b60af7d908d321e91de002eeb903e0c58f3cb6c0b55f02f",
+      "source_bytes": 17468,
+      "hosted_path": "docs/DEVELOPMENT.md",
+      "hosted_git_blob_sha1": "b078fa919cea2a5736f6a5768cc67ff3e92a1be6",
+      "hosted_sha256": "0c89f2592ac31661c6c6311480b0c37f29a4be8a838154730de2fa30efaf7773",
+      "hosted_bytes": 17926,
+      "bytes_unchanged": false,
+      "documentation_edits": [
+        {
+          "old": "../../ossm-assembly.FCStd",
+          "new": "../cad/ossm-assembly.FCStd"
+        },
+        {
+          "added": "Historical snapshot and relocation note"
+        }
+      ]
+    },
+    {
+      "source_repository": "researchanddesire/OSSM",
+      "source_commit": "74658b24405eae35bfdadbdc2bf749254ec18a02",
+      "source_path": "hardware/cad/actuator/source.json",
+      "source_git_blob_sha1": "170a8a51ce03666b05aecc6efca60a6b9699a4d2",
+      "source_sha256": "0db38d9c9e958580d2c2970d78e7221f77473c1916712c79461fa0f293f1ce49",
+      "source_bytes": 363012,
+      "hosted_path": "docs/actuator-source.json",
+      "hosted_git_blob_sha1": "170a8a51ce03666b05aecc6efca60a6b9699a4d2",
+      "hosted_sha256": "0db38d9c9e958580d2c2970d78e7221f77473c1916712c79461fa0f293f1ce49",
+      "hosted_bytes": 363012,
+      "bytes_unchanged": true
+    },
+    {
+      "source_repository": "researchanddesire/OSSM",
+      "source_commit": "74658b24405eae35bfdadbdc2bf749254ec18a02",
+      "source_path": "hardware/cad/stand/pitclamp-enclosure/source.json",
+      "source_git_blob_sha1": "c559e58180b62fced7d2eb33a24b072edf63a898",
+      "source_sha256": "27e7562a8e33329cb9313f880017350e6ae9a51544d53962419da36b48a1dc13",
+      "source_bytes": 548389,
+      "hosted_path": "docs/source.json",
+      "hosted_git_blob_sha1": "c559e58180b62fced7d2eb33a24b072edf63a898",
+      "hosted_sha256": "27e7562a8e33329cb9313f880017350e6ae9a51544d53962419da36b48a1dc13",
+      "hosted_bytes": 548389,
+      "bytes_unchanged": true,
+      "documentation_edits": []
+    },
+    {
+      "source_repository": "researchanddesire/OSSM",
+      "source_commit": "74658b24405eae35bfdadbdc2bf749254ec18a02",
+      "source_path": "hardware/cad/stand/pitclamp-enclosure/SHA256SUMS",
+      "source_git_blob_sha1": "cd800e811306fd6ad87edc35cfec1b2306090982",
+      "source_sha256": "4360200e8a0d77d0984c393bcb5859eb906b3e8658e77aa33f4563767212195a",
+      "source_bytes": 1537,
+      "hosted_path": "docs/upstream-SHA256SUMS",
+      "hosted_git_blob_sha1": "cd800e811306fd6ad87edc35cfec1b2306090982",
+      "hosted_sha256": "4360200e8a0d77d0984c393bcb5859eb906b3e8658e77aa33f4563767212195a",
+      "hosted_bytes": 1537,
+      "bytes_unchanged": true,
+      "documentation_edits": []
+    },
+    {
+      "source_repository": "researchanddesire/OSSM",
+      "source_commit": "74658b24405eae35bfdadbdc2bf749254ec18a02",
+      "source_path": "hardware/cad/stand/pitclamp-enclosure/.gitattributes",
+      "source_git_blob_sha1": "bb644bfc58bd6073b760c51a8614bdedba9bb4b5",
+      "source_sha256": "e29f2b13efc650d910dfbe2b2774c15d7b3bd5a15b324a9202f9c589c3f84855",
+      "source_bytes": 26,
+      "hosted_path": "docs/upstream.gitattributes",
+      "hosted_git_blob_sha1": "bb644bfc58bd6073b760c51a8614bdedba9bb4b5",
+      "hosted_sha256": "e29f2b13efc650d910dfbe2b2774c15d7b3bd5a15b324a9202f9c589c3f84855",
+      "hosted_bytes": 26,
+      "bytes_unchanged": true,
+      "documentation_edits": []
+    },
+    {
+      "source_repository": "researchanddesire/OSSM",
+      "source_commit": "74658b24405eae35bfdadbdc2bf749254ec18a02",
+      "source_path": "hardware/cad/stand/pitclamp-enclosure/print/body-black.stl",
+      "source_git_blob_sha1": "3d3501227e2e5efb198fdfbc0ca66e59862de1da",
+      "source_sha256": "38780b22b0cea70fed15178a18bf880cbb77fc3e23c7334ce49ad497f620f361",
+      "source_bytes": 3962984,
+      "hosted_path": "print/body-black.stl",
+      "hosted_git_blob_sha1": "3d3501227e2e5efb198fdfbc0ca66e59862de1da",
+      "hosted_sha256": "38780b22b0cea70fed15178a18bf880cbb77fc3e23c7334ce49ad497f620f361",
+      "hosted_bytes": 3962984,
+      "bytes_unchanged": true,
+      "documentation_edits": []
+    },
+    {
+      "source_repository": "researchanddesire/OSSM",
+      "source_commit": "74658b24405eae35bfdadbdc2bf749254ec18a02",
+      "source_path": "hardware/cad/stand/pitclamp-enclosure/print/body-cyan.stl",
+      "source_git_blob_sha1": "cdba93c2dc79bfd973721a8ca509b01c87397ae1",
+      "source_sha256": "73344e476f3584b2a34db15e351a51765d54ba42c412ff2f8da55f31430fb8f3",
+      "source_bytes": 688884,
+      "hosted_path": "print/body-cyan.stl",
+      "hosted_git_blob_sha1": "cdba93c2dc79bfd973721a8ca509b01c87397ae1",
+      "hosted_sha256": "73344e476f3584b2a34db15e351a51765d54ba42c412ff2f8da55f31430fb8f3",
+      "hosted_bytes": 688884,
+      "bytes_unchanged": true,
+      "documentation_edits": []
+    },
+    {
+      "source_repository": "researchanddesire/OSSM",
+      "source_commit": "74658b24405eae35bfdadbdc2bf749254ec18a02",
+      "source_path": "hardware/cad/stand/pitclamp-enclosure/print/body-pink.stl",
+      "source_git_blob_sha1": "f36de5e3c0689333be121dcc67c01e842487e868",
+      "source_sha256": "4915f84459489918507622da4a00fbf358784673dfc5e70ea4428a3f15ccd01b",
+      "source_bytes": 366084,
+      "hosted_path": "print/body-pink.stl",
+      "hosted_git_blob_sha1": "f36de5e3c0689333be121dcc67c01e842487e868",
+      "hosted_sha256": "4915f84459489918507622da4a00fbf358784673dfc5e70ea4428a3f15ccd01b",
+      "hosted_bytes": 366084,
+      "bytes_unchanged": true,
+      "documentation_edits": []
+    },
+    {
+      "source_repository": "researchanddesire/OSSM",
+      "source_commit": "74658b24405eae35bfdadbdc2bf749254ec18a02",
+      "source_path": "hardware/cad/stand/pitclamp-enclosure/print/body-white.stl",
+      "source_git_blob_sha1": "90660d74bc908705287c654ad812d1e4df5c89b0",
+      "source_sha256": "49969aeccb99e7db219c8438a5ed5b27d31d4e106a89a8ddaf8866ed9ffd4613",
+      "source_bytes": 441884,
+      "hosted_path": "print/body-white.stl",
+      "hosted_git_blob_sha1": "90660d74bc908705287c654ad812d1e4df5c89b0",
+      "hosted_sha256": "49969aeccb99e7db219c8438a5ed5b27d31d4e106a89a8ddaf8866ed9ffd4613",
+      "hosted_bytes": 441884,
+      "bytes_unchanged": true,
+      "documentation_edits": []
+    },
+    {
+      "source_repository": "researchanddesire/OSSM",
+      "source_commit": "74658b24405eae35bfdadbdc2bf749254ec18a02",
+      "source_path": "hardware/cad/stand/pitclamp-enclosure/print/body.stl",
+      "source_git_blob_sha1": "9f36b0d76f057333055eb59f17b5c57408780e86",
+      "source_sha256": "115c7670752b8399a6125fc6c7e8ba47c792dd1a2aeaf0d7206f9e65348f7258",
+      "source_bytes": 2375284,
+      "hosted_path": "print/body.stl",
+      "hosted_git_blob_sha1": "9f36b0d76f057333055eb59f17b5c57408780e86",
+      "hosted_sha256": "115c7670752b8399a6125fc6c7e8ba47c792dd1a2aeaf0d7206f9e65348f7258",
+      "hosted_bytes": 2375284,
+      "bytes_unchanged": true,
+      "documentation_edits": []
+    },
+    {
+      "source_repository": "researchanddesire/OSSM",
+      "source_commit": "74658b24405eae35bfdadbdc2bf749254ec18a02",
+      "source_path": "hardware/cad/stand/pitclamp-enclosure/print/cover-black.stl",
+      "source_git_blob_sha1": "4fdbd4082e8e87113ed42ac31353ba0fc937b264",
+      "source_sha256": "89b0156510cc5ad2d7c76f2ab4b9136fe5c10cbbd9462290b526d324b8567c19",
+      "source_bytes": 1125584,
+      "hosted_path": "print/cover-black.stl",
+      "hosted_git_blob_sha1": "4fdbd4082e8e87113ed42ac31353ba0fc937b264",
+      "hosted_sha256": "89b0156510cc5ad2d7c76f2ab4b9136fe5c10cbbd9462290b526d324b8567c19",
+      "hosted_bytes": 1125584,
+      "bytes_unchanged": true,
+      "documentation_edits": []
+    },
+    {
+      "source_repository": "researchanddesire/OSSM",
+      "source_commit": "74658b24405eae35bfdadbdc2bf749254ec18a02",
+      "source_path": "hardware/cad/stand/pitclamp-enclosure/print/cover-cyan.stl",
+      "source_git_blob_sha1": "a5edb4227cf7f518798f91dc41162c508f2ad4bb",
+      "source_sha256": "3ce069133fbc565ff3e42da4fcfe5b365c4a692b0c8dde910a6374d5fb7fa513",
+      "source_bytes": 43084,
+      "hosted_path": "print/cover-cyan.stl",
+      "hosted_git_blob_sha1": "a5edb4227cf7f518798f91dc41162c508f2ad4bb",
+      "hosted_sha256": "3ce069133fbc565ff3e42da4fcfe5b365c4a692b0c8dde910a6374d5fb7fa513",
+      "hosted_bytes": 43084,
+      "bytes_unchanged": true,
+      "documentation_edits": []
+    },
+    {
+      "source_repository": "researchanddesire/OSSM",
+      "source_commit": "74658b24405eae35bfdadbdc2bf749254ec18a02",
+      "source_path": "hardware/cad/stand/pitclamp-enclosure/print/cover-pink.stl",
+      "source_git_blob_sha1": "519a7274414545eb69106f8ba77ff610933b80a4",
+      "source_sha256": "197002d6d0dc6240d79709b5e138e1aac8d5307bb8233ebd5ea82d4e92289926",
+      "source_bytes": 33284,
+      "hosted_path": "print/cover-pink.stl",
+      "hosted_git_blob_sha1": "519a7274414545eb69106f8ba77ff610933b80a4",
+      "hosted_sha256": "197002d6d0dc6240d79709b5e138e1aac8d5307bb8233ebd5ea82d4e92289926",
+      "hosted_bytes": 33284,
+      "bytes_unchanged": true,
+      "documentation_edits": []
+    },
+    {
+      "source_repository": "researchanddesire/OSSM",
+      "source_commit": "74658b24405eae35bfdadbdc2bf749254ec18a02",
+      "source_path": "hardware/cad/stand/pitclamp-enclosure/print/cover-white.stl",
+      "source_git_blob_sha1": "395fff96cbc9daadd6005f5f5220b889ade94a1d",
+      "source_sha256": "d739cd626627df81535ea96a95314d879b4899de4c2a5919aa7cdf13f9082646",
+      "source_bytes": 485084,
+      "hosted_path": "print/cover-white.stl",
+      "hosted_git_blob_sha1": "395fff96cbc9daadd6005f5f5220b889ade94a1d",
+      "hosted_sha256": "d739cd626627df81535ea96a95314d879b4899de4c2a5919aa7cdf13f9082646",
+      "hosted_bytes": 485084,
+      "bytes_unchanged": true,
+      "documentation_edits": []
+    },
+    {
+      "source_repository": "researchanddesire/OSSM",
+      "source_commit": "74658b24405eae35bfdadbdc2bf749254ec18a02",
+      "source_path": "hardware/cad/stand/pitclamp-enclosure/print/cover.stl",
+      "source_git_blob_sha1": "e5c18e88b2e409bac4136c2a69f4cb2c66546a59",
+      "source_sha256": "d7ba6103e8bc8acaf67962e46f6ca3a8ba026a8a96a92accf68610196eecfec3",
+      "source_bytes": 820984,
+      "hosted_path": "print/cover.stl",
+      "hosted_git_blob_sha1": "e5c18e88b2e409bac4136c2a69f4cb2c66546a59",
+      "hosted_sha256": "d7ba6103e8bc8acaf67962e46f6ca3a8ba026a8a96a92accf68610196eecfec3",
+      "hosted_bytes": 820984,
+      "bytes_unchanged": true,
+      "documentation_edits": []
+    },
+    {
+      "source_repository": "researchanddesire/OSSM",
+      "source_commit": "74658b24405eae35bfdadbdc2bf749254ec18a02",
+      "source_path": "hardware/cad/stand/pitclamp-enclosure/print/pitclamp-enclosure-bambu-p2s-0p6.3mf",
+      "source_git_blob_sha1": "9dbc00eadf9a7855d9369b252ff55f6ce4f698f7",
+      "source_sha256": "c2b83647be747db20553a12a346b9526d30b59b434e8f34dbd490d9de8ce8324",
+      "source_bytes": 1943323,
+      "hosted_path": "print/pitclamp-enclosure-bambu-p2s-0p6.3mf",
+      "hosted_git_blob_sha1": "9dbc00eadf9a7855d9369b252ff55f6ce4f698f7",
+      "hosted_sha256": "c2b83647be747db20553a12a346b9526d30b59b434e8f34dbd490d9de8ce8324",
+      "hosted_bytes": 1943323,
+      "bytes_unchanged": true,
+      "documentation_edits": []
+    },
+    {
+      "source_repository": "researchanddesire/OSSM",
+      "source_commit": "74658b24405eae35bfdadbdc2bf749254ec18a02",
+      "source_path": "hardware/cad/stand/pitclamp-enclosure/print/pitclamp-enclosure.3mf",
+      "source_git_blob_sha1": "d9ef593b185084dacbd0a76b84eed7b2e92b9b26",
+      "source_sha256": "6e54ed6b705b4a590edea7a0dc4b208ce591d86ff7e6a10a9b1e49b7b77a9af1",
+      "source_bytes": 1930632,
+      "hosted_path": "print/pitclamp-enclosure.3mf",
+      "hosted_git_blob_sha1": "d9ef593b185084dacbd0a76b84eed7b2e92b9b26",
+      "hosted_sha256": "6e54ed6b705b4a590edea7a0dc4b208ce591d86ff7e6a10a9b1e49b7b77a9af1",
+      "hosted_bytes": 1930632,
+      "bytes_unchanged": true,
+      "documentation_edits": []
+    },
+    {
+      "source_repository": "researchanddesire/OSSM",
+      "source_commit": "74658b24405eae35bfdadbdc2bf749254ec18a02",
+      "source_path": "hardware/cad/stand/pitclamp-enclosure/artwork/README.md",
+      "source_git_blob_sha1": "fa7d6140813c2269e8ef87b9f29b652b9b20609a",
+      "source_sha256": "676dd4f571373fb23fe93415c08776c00ea804a7b52483dc937e711e090adb26",
+      "source_bytes": 3045,
+      "hosted_path": "src/artwork/README.md",
+      "hosted_git_blob_sha1": "fa7d6140813c2269e8ef87b9f29b652b9b20609a",
+      "hosted_sha256": "676dd4f571373fb23fe93415c08776c00ea804a7b52483dc937e711e090adb26",
+      "hosted_bytes": 3045,
+      "bytes_unchanged": true,
+      "documentation_edits": []
+    },
+    {
+      "source_repository": "researchanddesire/OSSM",
+      "source_commit": "74658b24405eae35bfdadbdc2bf749254ec18a02",
+      "source_path": "hardware/cad/stand/pitclamp-enclosure/artwork/oshw-logo-filled-black.svg",
+      "source_git_blob_sha1": "ab92dff4f1fea983a96cbc83366c51176db15a79",
+      "source_sha256": "23c91a96982671e3889053df16af7ba3fbf0a4e5d6219f224d42fc180290a485",
+      "source_bytes": 7287,
+      "hosted_path": "src/artwork/oshw-logo-filled-black.svg",
+      "hosted_git_blob_sha1": "ab92dff4f1fea983a96cbc83366c51176db15a79",
+      "hosted_sha256": "23c91a96982671e3889053df16af7ba3fbf0a4e5d6219f224d42fc180290a485",
+      "hosted_bytes": 7287,
+      "bytes_unchanged": true,
+      "documentation_edits": []
+    },
+    {
+      "source_repository": "researchanddesire/OSSM",
+      "source_commit": "74658b24405eae35bfdadbdc2bf749254ec18a02",
+      "source_path": "hardware/cad/stand/pitclamp-enclosure/artwork/rd-conformal-neo-memphis.svg",
+      "source_git_blob_sha1": "d2f23a78a25c66c89af456baec2356e53929dd5a",
+      "source_sha256": "8421c2781fcdf846f5c0de8e9addf2a63d87e23119297dd6334cf504f8007e84",
+      "source_bytes": 524583,
+      "hosted_path": "src/artwork/rd-conformal-neo-memphis.svg",
+      "hosted_git_blob_sha1": "d2f23a78a25c66c89af456baec2356e53929dd5a",
+      "hosted_sha256": "8421c2781fcdf846f5c0de8e9addf2a63d87e23119297dd6334cf504f8007e84",
+      "hosted_bytes": 524583,
+      "bytes_unchanged": true,
+      "documentation_edits": []
+    }
+  ],
+  "original_source_licenses": [
+    {
+      "source_repository": "researchanddesire/OSSM",
+      "source_commit": "74658b24405eae35bfdadbdc2bf749254ec18a02",
+      "source_path": "LICENSE",
+      "source_git_blob_sha1": "37b01c7d0ceef5b7fd6b533119411cdd1b8d3429",
+      "source_sha256": "6552677ba6bd9e7d01db9e168c16703d3276e82ccc8b46ce7d543c1bdec0d191",
+      "hosted_notice": "docs/SOURCE-NOTICE.md"
+    },
+    {
+      "source_repository": "researchanddesire/OSSM",
+      "source_commit": "74658b24405eae35bfdadbdc2bf749254ec18a02",
+      "source_path": "LICENSES/CERN-OHL-S-2.0.txt",
+      "source_git_blob_sha1": "0f1092207caa645ff426e0cc40b7eaad69caecb1",
+      "source_sha256": "253ad3f89603e728abfa60c36fbcaf8225cf55c1eab12725f19fb3d74d647f3a",
+      "hosted_notice": "../../../../LICENSES/CERN-OHL-S-2.0.txt"
+    }
+  ],
+  "hardware_license": "CERN-OHL-S-2.0",
+  "artwork_license_notice": "OSHWA gear: Macklin Chaffee (2011), CC-SA, version unspecified in original source; retained in src/artwork/README.md",
+  "native_external_dependency_scope": {
+    "enclosure_objects": 132,
+    "enclosure_embedded_BRep_entries": 107,
+    "external_CAD_file_properties": 0,
+    "source_artwork_path_strings_are_historical_metadata": true,
+    "customized_assembly_objects": 834,
+    "double_actuator_link": "Internal Double_Actuator\u2192Single_Actuator, no external file"
+  },
+  "retained_source_references": [
+    {
+      "repository": "KinkyMakers/OSSM-hardware",
+      "commit": "b7f01bf6df1be6f3ebf17dc0e31ed64ddf4c15b7",
+      "path": "Printed Parts/Mounting/STEP/OSSM - Base - PitClamp Mini - Lower V1.1.stp",
+      "git_blob_sha": "78a24d5c75c6644f92007073080a5a79f10744b2",
+      "use": "inherited Standard PitClamp Mini lower source"
+    },
+    {
+      "repository": "KinkyMakers/OSSM-hardware",
+      "commit": "b7f01bf6df1be6f3ebf17dc0e31ed64ddf4c15b7",
+      "path": "Printed Parts/Mounting/STEP/OSSM - PCB - Box.stp",
+      "git_blob_sha": "7fd25d1141c3bae089513ca3dc47433878652d46",
+      "use": "initial PCB mounting measurements"
+    },
+    {
+      "repository": "researchanddesire/community-mods",
+      "commit": "aee6c9e4df47ea35281a559f2808685ae531cd69",
+      "path": "mods/ossm/ossm-rs485-pcb-cover/cad/OSSM-Cover-Interchangeable.FCStd",
+      "sha256": "35c07380972da4cd06dcb9c5e4565ec71bceb3148f9672a4cfed4b2428eca5b3",
+      "use": "Exact native reset/AUX mechanics, face inlays and I/O artwork; adapted only for the PitClamp board registration and striker reach"
+    }
+  ],
+  "other_assembly_sources": "The exact customized assembly embeds source geometry. Additional stock actuator source paths in docs/actuator-source.json remain pinned to the source OSSM commit. The curved-front design is also hosted independently in community-mods.",
+  "geometry_regenerated_or_modified": false,
+  "print_Gcode_logs_or_diagnostic_reports_added": false
+}
