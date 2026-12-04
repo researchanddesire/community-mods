@@ -4,7 +4,7 @@
 
 This prototype combines the motor clamp and motherboard enclosure on the moving arm of an OSSM stand. The removable cover has printed reset/AUX buttons and I/O symbols oriented for the folded stand view. The opposite face carries a pink heart, cyan open-hardware gear and segmented rings on black.
 
-[Bambu 3MF](print/pitclamp-enclosure-bambu-p2s-0p6.3mf) · [FreeCAD](cad/pitclamp-enclosure.FCStd) · [Stand assembly reference](cad/ossm-assembly.FCStd) · [Design notes](docs/DESIGN.md)
+[Bambu 3MF](https://media.githubusercontent.com/media/researchanddesire/community-mods/db87f35d98c90a76d35396fbfbe354a51538c2db/mods/ossm/pitclamp-pcb-enclosure/print/pitclamp-enclosure-bambu-p2s-0p6.3mf) · [FreeCAD](https://media.githubusercontent.com/media/researchanddesire/community-mods/db87f35d98c90a76d35396fbfbe354a51538c2db/mods/ossm/pitclamp-pcb-enclosure/cad/pitclamp-enclosure.FCStd) · [Stand assembly reference](https://media.githubusercontent.com/media/researchanddesire/community-mods/db87f35d98c90a76d35396fbfbe354a51538c2db/mods/ossm/pitclamp-pcb-enclosure/cad/ossm-assembly.FCStd) · [Design notes](docs/DESIGN.md)
 
 - P2S project: 0.6 mm High Flow nozzle, 0.2 mm layers; map the four colors to your AMS.
 - Print the decorated faces down. Review body supports; preserve the cover's 0.2 mm bridge layers.
